@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "longstories": {
+      "serverUrl": "https://longstories.ai/api/mcp"
+    }
+  }
+}
