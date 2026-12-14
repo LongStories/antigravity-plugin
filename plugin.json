@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "longstories",
   "displayName": "LongStories",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Create long AI videos up to 15 minutes within your account limits. Continue series with consistent characters. Edit scripts, Cards and Shots, and export.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
