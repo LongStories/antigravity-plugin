@@ -17,7 +17,7 @@ Then open `/plugin`, expand **longstories** under Installed and choose **Sign in
 
 ## What you need
 
-A LongStories account. A new video needs a paid plan, as on the website. The plugin uses your account, your projects and your credits, with the same rules and prices as the website.
+A LongStories account. Eligible never-paid accounts can create one free 15s or 30s Pro 480p Video Story (watermarked, public, share-only); ongoing video creation and file downloads need a paid plan. The plugin uses your account, your projects and your credits, with the same rules and prices as the website.
 
 ## Spending
 
